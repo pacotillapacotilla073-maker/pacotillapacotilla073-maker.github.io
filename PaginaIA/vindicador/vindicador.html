@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Detalle Mob</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #1e293b;
+    color: white;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+    display: flex;
+    height: 100vh;
+}
+
+/* IMAGEN */
+.imagen {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen img {
+    width: 80%;
+    border-radius: 15px;
+}
+
+/* DESCRIPCIÓN */
+.descripcion {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+.descripcion h1 {
+    color: #22c55e;
+    font-size: 40px;
+}
+
+.descripcion p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* BOTÓN */
+.boton {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #22c55e;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: fit-content;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #16a34a;
+    transform: scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- IMAGEN -->
+    <div class="imagen">
+        <img src="vindicador.png">
+    </div>
+
+    <!-- DESCRIPCIÓN -->
+    <div class="descripcion">
+        <h1>Vindicador</h1>
+        <p>
+El Vindicador de Minecraft es un aldeano hostil que usa un hacha para atacar. Aparece en mansiones del bosque y asaltos, y es muy fuerte y rápido en combate cuerpo a cuerpo.
+        </p>
+
+        <!-- BOTÓN FUNCIONAL -->
+        <button class="boton" onclick="history.back()">
+            Regresar
+        </button>
+    </div>
+
+</div>
+
+</body>
+</html>

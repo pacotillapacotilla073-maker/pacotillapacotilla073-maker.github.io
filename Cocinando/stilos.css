@@ -1,0 +1,81 @@
+/* Configuración general del cuerpo */
+body {
+    background-color: #66ff66; /* Fondo verde claro */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* El contenedor principal que centra la web */
+#todo {
+    width: 800px;
+    margin: 20px auto; /* Centra horizontalmente */
+    background-color: white;
+    border: 1px solid #333;
+}
+
+/* Estilo de la cabecera */
+#cabecera img {
+    width: 100%;
+    display: block;
+}
+
+/* Estilo del menú horizontal */
+#menu {
+    background-color: #333;
+    overflow: hidden; /* Limpia los flotantes de los li */
+}
+
+#menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu li {
+    float: left;
+}
+
+#menu li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+#menu li a:hover {
+    background-color: #111; /* Efecto al pasar el ratón */
+    color: #66ff66;
+}
+
+/* Sección de contenido */
+#contenido {
+    padding: 20px;
+    overflow: hidden; /* Truco mágico para que el texto rodee la imagen */
+}
+
+#contenido h2 {
+    color: #0099ff;
+    text-align: center;
+}
+
+#contenido h3 {
+    color: #000099;
+    text-align: right;
+}
+
+#contenido img {
+    float: left; /* Hace que la imagen flote a la izquierda */
+    margin-right: 15px;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+
+/* Pie de página */
+#pie {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #ccc;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+body {
+  font-family: Arial;
+  background: #dcdcb8;
+  text-align: center;
+}
+
+table {
+  margin: auto;
+  border-collapse: collapse;
+  width: 90%;
+}
+
+th {
+  background: linear-gradient(to right, #6a5acd, #7b68ee);
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  transition: 0.3s;
+}
+
+/* Color de fila específico: línea 3 y 5 (recordando que tbody tr empieza en 1) */
+tbody tr:nth-child(3) td {
+  background: #ffa07a; /* color salmón */
+}
+
+tbody tr:nth-child(5) td {
+  background: #ffa07a; /* color celeste */
+}
+
+/*  EFECTO HOVER (se sobrepone al color inicial) */
+tbody tr:hover td {
+  background: #2e508b;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Registro de inventario</h1>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>PRODUCTO</th>
+      <th>CANTIDAD</th>
+      <th>PRECIO UNITARIO</th>
+      <th>TOTAL</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>LAPICES</td><td>50</td><td>5</td><td>250$</td>
+    </tr>
+    <tr>
+      <td>CUARDERNO</td><td>20</td><td>25</td><td>500$</td>
+    </tr>
+    <tr>
+      <td>MOCHILA</td><td>10</td><td>200</td><td>2000$</td>
+    </tr>
+    <tr>
+      <td>Borradores</td><td>30</td><td>3</td><td>90$</td>
+    </tr>
+    <tr>
+      <td>colores</td><td>15</td><td>15</td><td>225$</td>
+    </tr>
+  </tbody>
+
+</table>
+
+</body>
+</html>

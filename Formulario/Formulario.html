@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#e5e5e5;
+}
+
+.contenedor{
+    width: 600px;
+    margin: auto;
+    border: 2px solid black;
+}
+
+.titulo{
+    background: blue;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td{
+    border: 1px solid gray;
+    padding: 8px;
+}
+
+input, select{
+    width: 95%;
+    padding: 5px;
+}
+
+.mensaje{
+    color: red;
+    font-size: 12px;
+}
+</style>
+
+<script>
+function validarFormulario(){
+    let valido = true;
+
+    // limpiar mensajes
+    let errores = document.querySelectorAll(".mensaje");
+    errores.forEach(e => e.innerHTML = "");
+
+    function validar(id, mensaje){
+        let campo = document.getElementById(id);
+        if(campo.value.trim() === ""){
+            document.getElementById("error_" + id).innerHTML = mensaje;
+            valido = false;
+        }
+    }
+
+    validar("nombre", "Ingrese su nombre");
+    validar("apellido", "Ingrese su apellido");
+    validar("email", "Ingrese su email");
+    validar("direccion", "Ingrese su dirección");
+    validar("ciudad", "Ingrese su ciudad");
+    validar("cp", "Ingrese código postal");
+
+    if(valido){
+        alert("Registrado correctamente ✅");
+    }
+
+    return false; // evita recargar
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+    <div class="titulo">Información de usuario</div>
+
+    <form onsubmit="return validarFormulario()">
+        <table>
+            <tr>
+                <td>Nombre *</td>
+                <td>
+                    <input type="text" id="nombre">
+                    <div id="error_nombre" class="mensaje"></div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Apellido *</td>
+                <td>
+                    <input type="text" id="apellido">
+                    <div id="error_apellido" class="mensaje"></div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Email *</td>
+                <td>
+                    <input type="email" id="email">
+                    <div id="error_email" class="mensaje"></div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Compañía</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Dirección *</td>
+                <td>
+                    <input type="text" id="direccion">
+                    <div id="error_direccion" class="mensaje"></div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Ciudad *</td>
+                <td>
+                    <input type="text" id="ciudad">
+                    <div id="error_ciudad" class="mensaje"></div>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Provincia</td>
+                <td>
+                    <select>
+                        <option></option>
+                        <option>Valladolid</option>
+                        <option>Temozon</option>
+                        <option>Mérida</option>
+                        <option>Valladolid</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Código Postal *</td>
+                <td>
+                    <input type="text" id="cp">
+                    <div id="error_cp" class="mensaje"></div>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox"> Enviar confirmación vía email
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" style="background:blue; color:white;">
+                    Copia de información <input type="checkbox">
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" style="text-align:center;">
+                    <button type="submit">Enviar</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+</body>
+</html>

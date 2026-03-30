@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mobs de Minecraft</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    color: white;
+
+    /* FONDO CON TU IMAGEN */
+    background-image: url("Imajenes/fondo.jpg"); /* cambia el nombre si es necesario */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+
+    font-size: 30px;
+    color: #000000;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    display: block;
+    background: rgba(15, 23, 42, 0.9);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>Mobs de Minecraft</header>
+
+<div class="contenedor">
+
+<a href="creeper/creeper.html" class="card">
+<img src="Imajenes/creeper.jpg">
+<h3>Creeper</h3>
+</a>
+
+<a href="zombie/zombie.html" class="card">
+<img src="Imajenes/zombie.jpg">
+<h3>Zombie</h3>
+</a>
+
+<a href="enderman/enderman.html" class="card">
+<img src="Imajenes/enderman.jpg">
+<h3>Enderman</h3>
+</a>
+
+<a href="esqueleto/esqueleto.html" class="card">
+<img src="Imajenes/esqueleto.jpg">
+<h3>Esqueleto</h3>
+</a>
+
+<a href="slime/slime.html" class="card">
+<img src="Imajenes/slime.jpg">
+<h3>Slime</h3>
+</a>
+
+<a href="vindicador/vindicador.html" class="card">
+<img src="Imajenes/vindicador.jpg">
+<h3>Vindicador</h3>
+</a>
+
+<a href="ghast/ghast.html" class="card">
+<img src="Imajenes/ghast.jpg">
+<h3>Ghast</h3>
+</a>
+
+<a href="ender dragon/ender dragon.html" class="card">
+<img src="Imajenes/ender dragon.jpg">
+<h3>Ender Dragon</h3>
+</a>
+
+</div>
+
+</body>
+</html>

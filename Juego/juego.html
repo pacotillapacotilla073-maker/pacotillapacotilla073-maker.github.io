@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Leer la Mente</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background: black;
+    padding: 20px;
+    font-size: 28px;
+    color: #22c55e;
+}
+
+/* CONTENEDOR */
+.container {
+    margin-top: 50px;
+}
+
+/* INPUT */
+input {
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+}
+
+/* BOTON */
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin-top: 15px;
+    background: #22c55e;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* BARRA */
+.barra {
+    width: 60%;
+    height: 25px;
+    background: #1e293b;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.progreso {
+    height: 100%;
+    width: 0%;
+    background: #22c55e;
+    transition: width 1s linear;
+}
+
+/* MENSAJE */
+#mensaje {
+    margin-top: 20px;
+    font-size: 22px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>🧠 Voy a leer tu mente</header>
+
+<div class="container">
+    <p>Ingrese un número:</p>
+    <input type="number" id="numero">
+
+    <br>
+    <button onclick="leerMente()">Leer mente 🔮</button>
+
+    <!-- BARRA -->
+    <div class="barra">
+        <div class="progreso" id="progreso"></div>
+    </div>
+
+    <div id="mensaje"></div>
+</div>
+
+<script>
+function leerMente() {
+    let num = document.getElementById("numero").value;
+
+    if(num === "") {
+        alert("Por favor ingresa un número");
+        return;
+    }
+
+    let progreso = document.getElementById("progreso");
+    let mensaje = document.getElementById("mensaje");
+
+    let tiempo = 60; // segundos
+    let contador = 0;
+
+    let mensajes = [
+        "Analizando tu mente... 🧠",
+        "Detectando pensamientos... 🔍",
+        "Casi lo tengo... 😯",
+        "Descifrando número... 🔢",
+        "Un momento más... ⏳"
+    ];
+
+    let intervalo = setInterval(function() {
+        contador++;
+
+        // Barra de progreso
+        let porcentaje = (contador / tiempo) * 100;
+        progreso.style.width = porcentaje + "%";
+
+        // Cambiar mensaje cada 10 segundos
+        let index = Math.floor(contador / 10);
+        if(index < mensajes.length) {
+            mensaje.innerHTML = mensajes[index];
+        }
+
+        // Cuando termina
+        if(contador >= tiempo) {
+            clearInterval(intervalo);
+            mensaje.innerHTML = "😱 El número que pensaste fue: " + num;
+        }
+
+    }, 1000);
+}
+</script>
+
+</body>
+</html>

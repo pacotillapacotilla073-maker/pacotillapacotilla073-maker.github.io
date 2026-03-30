@@ -1,0 +1,89 @@
+/* 1. Fondo General de la Página */
+body {
+    background-color: #008000; /* Verde sólido de fondo */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. El Contenedor que centra la web */
+#todo {
+    width: 950px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+/* 3. LA CABECERA (Lo más importante para la imagen) */
+#cabecera {
+    /* Degradado verde como el de la imagen */
+    background: linear-gradient(to bottom, #00b300 0%, #008000 100%);
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-bottom: 2px solid #004d00;
+}
+
+/* Estilo del texto "elinvernadero.com" */
+#cabecera h1 {
+    color: #4dff4d; /* Verde neón suave */
+    font-size: 60px;
+    font-family: 'Brush Script MT', cursive; /* Letra cursiva parecida a la imagen */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    margin: 0;
+}
+
+/* 4. EL MENÚ (Integrado abajo de la cabecera) */
+#menu {
+    background-color: #004d00; /* Verde muy oscuro */
+    width: 100%;
+}
+
+#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Centra los botones */
+}
+
+#menu li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+/* Efecto al pasar el ratón por el menú */
+#menu li a:hover {
+    background-color: #008000;
+    color: #fff;
+}
+
+/* 5. ÁREA DE CONTENIDO */
+#contenido {
+    padding: 40px;
+    background-color: white;
+    min-height: 400px;
+    line-height: 1.6;
+}
+
+#contenido h2 {
+    color: #008000;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* 6. PIE DE PÁGINA */
+#pie {
+    background-color: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+}
